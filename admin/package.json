@@ -1,0 +1,15 @@
+{
+  "name": "tellship-auspost-rates-admin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Australia Post Rates admin screens: one React app over the plugin's REST routes",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "test": "wp-scripts test-unit-js"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.0.0",
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

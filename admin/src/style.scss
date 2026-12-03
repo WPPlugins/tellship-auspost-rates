@@ -1,0 +1,135 @@
+// The Australia Post Rates screens. Colours and sizes follow the approved mockup; every text colour meets 4.5:1 on its ground.
+.tpr {
+	--tpr-ink: #17191e;
+	--tpr-muted: #5b616b;
+	--tpr-line: #dcdad3;
+	--tpr-green: #1f5a3d;
+	max-width: 1280px;
+	margin: 20px 20px 40px 0;
+	color: var(--tpr-ink);
+	font-size: 14px;
+	line-height: 1.5;
+
+	h1 { margin: 0; font-size: 28px; font-weight: 700; }
+	h2 { margin: 0 0 4px; font-size: 17px; font-weight: 600; }
+	a, .tpr-link { color: var(--tpr-green); }
+}
+.tpr-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.tpr-header__title { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.tpr-tabs {
+	display: flex; flex-wrap: wrap; gap: 4px; margin: 18px 0 24px; border-bottom: 1px solid var(--tpr-line);
+	a { padding: 12px 14px; margin-bottom: -1px; color: var(--tpr-muted); font-weight: 600; text-decoration: none; border-bottom: 3px solid transparent; }
+	a.is-current { color: var(--tpr-ink); border-bottom-color: var(--tpr-green); }
+}
+.tpr-columns { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px; }
+.tpr-columns__main { flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.tpr-columns__side { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.tpr-card {
+	box-sizing: border-box; padding: 22px; background: #fff; border: 1px solid var(--tpr-line); border-radius: 10px;
+	&--open { margin-top: 20px; border-color: var(--tpr-green); }
+	&--dark { background: var(--tpr-ink); border-color: var(--tpr-ink); color: #fff; h2 { color: #fff; } p { color: #c9ccd1; } }
+}
+.tpr-card__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.tpr-card__inset { padding: 6px 16px 10px; background: #fff; color: var(--tpr-ink); border-radius: 8px; p { color: var(--tpr-muted); } }
+.tpr-subhead { margin-top: 24px !important; }
+.tpr-muted { color: var(--tpr-muted); }
+.tpr-small { font-size: 12px; }
+.tpr-hint { margin: 6px 0 0; color: var(--tpr-muted); font-size: 13px; }
+.tpr-label { display: block; margin: 12px 0 6px; font-weight: 600; }
+.tpr-pill {
+	display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap;
+	&--ok { background: #e3f1e8; color: #174d33; }
+	&--warn { background: #fbecd2; color: #7a4500; }
+	&--bad { background: #f9e1df; color: #8f1d17; }
+	&--neutral { background: #ecebe6; color: #3d424a; }
+}
+.tpr-in {
+	box-sizing: border-box; min-height: 44px; max-width: 100%; padding: 9px 10px; background: #fff; color: var(--tpr-ink); border: 1px solid #8f8c84; border-radius: 6px; font: inherit;
+	&--num { width: 96px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+	&--wide { width: 100%; }
+	&:disabled { background: #f6f5f1; color: var(--tpr-muted); }
+}
+.tpr-row { display: flex; flex-wrap: wrap; gap: 16px; }
+.tpr-grow { flex: 1 1 240px; min-width: 0; }
+.tpr-fieldset { margin: 0; padding: 0; border: 0; }
+.tpr-check { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
+.tpr-fieldset .tpr-check { display: flex; }
+.tpr-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 16px; }
+.tpr-scroll { overflow-x: auto; }
+.tpr-table {
+	width: 100%; min-width: 640px; border-collapse: collapse;
+	th { padding: 10px 12px; color: var(--tpr-muted); font-size: 12px; font-weight: 600; text-align: left; border-bottom: 1px solid var(--tpr-line); }
+	td { padding: 12px; vertical-align: middle; border-bottom: 1px solid #ecebe6; }
+	tr.is-open td { background: #f1f6f3; }
+}
+.tpr-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.tpr-figure { font-size: 30px; font-weight: 700; line-height: 1.3; }
+.tpr-checks {
+	margin: 8px 0 0; padding: 0; list-style: none;
+	li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #ecebe6; }
+}
+.tpr-checks__right { display: flex; align-items: center; gap: 12px; }
+.tpr-rate { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #ecebe6; }
+.tpr-rate__name { font-weight: 600; }
+.tpr-rate__price { font-weight: 700; white-space: nowrap; }
+.tpr-steps { color: var(--tpr-muted); font-size: 12px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.tpr-kv { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 6px 12px; margin: 16px 0 0; font-size: 13px; dt { color: var(--tpr-muted); } dd { margin: 0; } }
+.tpr-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 14px 0; }
+.tpr-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.tpr-filter {
+	min-height: 44px; padding: 0 16px; background: #fff; color: var(--tpr-ink); border: 1px solid #8f8c84; border-radius: 6px; font: 600 14px inherit; cursor: pointer;
+	&.is-current { background: var(--tpr-ink); color: #fff; border-color: var(--tpr-ink); }
+	&:disabled { color: var(--tpr-muted); cursor: default; }
+}
+.tpr-link { padding: 0; background: none; border: 0; font: inherit; text-decoration: underline; cursor: pointer; }
+.tpr-loading { display: flex; align-items: center; gap: 8px; color: var(--tpr-muted); }
+.tpr-find { display: flex; flex-wrap: wrap; gap: 8px; }
+.tpr-find__box { flex: 1 1 200px; }
+.tpr-find .components-button { min-height: 44px; }
+.tpr-found { margin: 10px 0 0; padding: 0; list-style: none; li { margin: 0; } .tpr-link { min-height: 44px; text-align: left; } }
+.tpr-log { min-width: 560px; margin: 0; padding: 16px; background: var(--tpr-ink); color: #e8e6df; border-radius: 8px; font: 12px/1.7 ui-monospace, Menlo, Consolas, monospace; white-space: pre; }
+.tpr-break { overflow-wrap: anywhere; }
+.tpr-headline { margin: 8px 0 4px; font-size: 22px; font-weight: 700; line-height: 1.3; }
+.tpr-alert { margin: 8px 0 14px; padding: 12px 14px; background: #fbecd2; color: #5c3400; border-radius: 8px; }
+.tpr-features { margin: 8px 0 0; padding: 0 0 0 18px; color: var(--tpr-muted); font-size: 13px; li { margin: 0; } }
+.tpr-in--mono { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.tpr-in[aria-invalid="true"] { border-color: #8f1d17; }
+.tpr-key { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 16px; padding-top: 6px; border-top: 1px solid var(--tpr-line); }
+.tpr-key__ending { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+.tpr-key__acts, .tpr-key-form__acts { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.tpr-key__acts .tpr-link, .tpr-key-form__acts .tpr-link { min-height: 44px; font-weight: 600; }
+.tpr-key-form__acts { margin-top: 12px; }
+.tpr-key-form__acts .components-button { min-height: 44px; }
+// Brought into view when a quote is opened: clear of WordPress's fixed admin bar, and with no focus ring on a card nobody tabbed to.
+.tpr-card--open { scroll-margin-top: 56px; &:focus { outline: none; } }
+// Packaging: three sides of a box side by side, and a row's Remove as tall as its inputs.
+.tpr-in--side { width: 64px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.tpr-nowrap { white-space: nowrap; }
+.tpr-link--row { min-height: 44px; font-weight: 600; }
+.tpr-packed + .tpr-packed { margin-top: 8px; }
+// Packing rules: one row per rule that says what it does, opening to its lines.
+.tpr-rule { margin-top: 10px; border: 1px solid var(--tpr-line); border-radius: 8px; }
+.tpr-rule--drop-before { box-shadow: 0 -4px 0 -1px #1f5a3d; }
+.tpr-rule--drop-after { box-shadow: 0 4px 0 -1px #1f5a3d; }
+.tpr-rule.is-dragged { opacity: 0.5; }
+.tpr-grip { padding: 10px 6px 10px 0; color: #8f8c84; font-size: 18px; letter-spacing: -4px; line-height: 1; cursor: grab; user-select: none; &:active { cursor: grabbing; } }
+.tpr-rule__head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 8px 12px; }
+.tpr-rule__num { width: 20px; color: var(--tpr-muted); font-family: ui-monospace, Menlo, Consolas, monospace; }
+.tpr-rule__summary { flex: 1 1 260px; min-width: 0; font-weight: 600; overflow-wrap: anywhere; }
+.tpr-rule__body { padding: 14px 12px 16px; background: #fbfaf7; border-top: 1px solid #ecebe6; border-radius: 0 0 8px 8px; }
+.tpr-rule__line { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; margin-bottom: 10px; }
+.tpr-small-label { display: block; margin-bottom: 4px; color: var(--tpr-muted); font-size: 12px; font-weight: 600; }
+.tpr-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background: #fff; color: var(--tpr-ink); border: 1px solid #8f8c84; border-radius: 6px; font: inherit; cursor: pointer; &:disabled { color: #b3b0a8; border-color: var(--tpr-line); cursor: default; } }
+.tpr-chosen { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-height: 44px; font-weight: 600; }
+.tpr-link--danger { color: #8f1d17; }
+
+/* The heading of a group of rows, as "Within Australia" over the services table's first two. */
+.tpr-table__group th { padding-top: 14px; border-bottom: 0; color: var(--tpr-muted); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+
+/* The steps to a price, one a row: what the step is, and the price after it. */
+.tpr-steps-table { margin-top: 6px; border-collapse: collapse; color: var(--tpr-muted); font-size: 13px;
+	th { padding: 2px 16px 2px 0; font-weight: 400; text-align: left; }
+	td { padding: 2px 0; text-align: right; font-variant-numeric: tabular-nums; }
+}
+// The Connect screen's list of what is sent, and when.
+.tpr-sent { margin: 14px 0; dt { margin-top: 12px; font-weight: 600; } dd { margin: 2px 0 0; } }
